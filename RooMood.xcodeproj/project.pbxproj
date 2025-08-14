@@ -1,0 +1,697 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		781C84CB2E4D1D6400EB3B6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 781C84B52E4D1D6200EB3B6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 781C84BC2E4D1D6200EB3B6B;
+			remoteInfo = RooMood;
+		};
+		781C84D52E4D1D6400EB3B6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 781C84B52E4D1D6200EB3B6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 781C84BC2E4D1D6200EB3B6B;
+			remoteInfo = RooMood;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		781C84BD2E4D1D6200EB3B6B /* RooMood.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RooMood.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		781C84CA2E4D1D6400EB3B6B /* RooMoodTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RooMoodTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		781C84D42E4D1D6400EB3B6B /* RooMoodUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RooMoodUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		781C84F22E4D269200EB3B6B /* Exceptions for "Extensions" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Array.swift,
+				CoreDataStack.swift,
+				CoreModel.xcdatamodeld,
+				DateConvert.swift,
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+		781C84F52E4D26C500EB3B6B /* Exceptions for "Launch" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Launch Screen 2.storyboard",
+				"Launch Screen.storyboard",
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+		781C84F82E4D26D100EB3B6B /* Exceptions for "OB" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				OB1.swift,
+				OB2.swift,
+				OB3.swift,
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+		781C85022E4D26F500EB3B6B /* Exceptions for "Loading" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LoadingView.swift,
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+		781C85052E4D270100EB3B6B /* Exceptions for "TabBar" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TabBar.swift,
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+		781C850C2E4D275E00EB3B6B /* Exceptions for "Views" folder in "RooMood" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Diary/DiaryView.swift,
+				Diary/DiaryViewModel.swift,
+				Diary/NewEntry.swift,
+				Moods/MoodsView.swift,
+				Moods/MoodsViewModel.swift,
+				Settings/SettingsView.swift,
+				Statistics/StatisticsView.swift,
+				Statistics/StatisticsViewModel.swift,
+			);
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		781C84BF2E4D1D6200EB3B6B /* RooMood */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RooMood;
+			sourceTree = "<group>";
+		};
+		781C84CD2E4D1D6400EB3B6B /* RooMoodTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RooMoodTests;
+			sourceTree = "<group>";
+		};
+		781C84D72E4D1D6400EB3B6B /* RooMoodUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RooMoodUITests;
+			sourceTree = "<group>";
+		};
+		781C84E92E4D264500EB3B6B /* Extensions */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C84F22E4D269200EB3B6B /* Exceptions for "Extensions" folder in "RooMood" target */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		781C84EA2E4D265100EB3B6B /* TabBar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C85052E4D270100EB3B6B /* Exceptions for "TabBar" folder in "RooMood" target */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		781C84EB2E4D265900EB3B6B /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C850C2E4D275E00EB3B6B /* Exceptions for "Views" folder in "RooMood" target */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		781C84EC2E4D266000EB3B6B /* OB */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C84F82E4D26D100EB3B6B /* Exceptions for "OB" folder in "RooMood" target */,
+			);
+			path = OB;
+			sourceTree = "<group>";
+		};
+		781C84ED2E4D266700EB3B6B /* Launch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C84F52E4D26C500EB3B6B /* Exceptions for "Launch" folder in "RooMood" target */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		781C84EE2E4D266E00EB3B6B /* Loading */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				781C85022E4D26F500EB3B6B /* Exceptions for "Loading" folder in "RooMood" target */,
+			);
+			path = Loading;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		781C84BA2E4D1D6200EB3B6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84C72E4D1D6400EB3B6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84D12E4D1D6400EB3B6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		781C84B42E4D1D6200EB3B6B = {
+			isa = PBXGroup;
+			children = (
+				781C84E72E4D1E6000EB3B6B /* Project */,
+				781C84BF2E4D1D6200EB3B6B /* RooMood */,
+				781C84CD2E4D1D6400EB3B6B /* RooMoodTests */,
+				781C84D72E4D1D6400EB3B6B /* RooMoodUITests */,
+				781C84BE2E4D1D6200EB3B6B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		781C84BE2E4D1D6200EB3B6B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				781C84BD2E4D1D6200EB3B6B /* RooMood.app */,
+				781C84CA2E4D1D6400EB3B6B /* RooMoodTests.xctest */,
+				781C84D42E4D1D6400EB3B6B /* RooMoodUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		781C84E72E4D1E6000EB3B6B /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				781C84EB2E4D265900EB3B6B /* Views */,
+				781C84EA2E4D265100EB3B6B /* TabBar */,
+				781C84E92E4D264500EB3B6B /* Extensions */,
+				781C84E82E4D263A00EB3B6B /* StartScreens */,
+			);
+			path = Project;
+			sourceTree = "<group>";
+		};
+		781C84E82E4D263A00EB3B6B /* StartScreens */ = {
+			isa = PBXGroup;
+			children = (
+				781C84EE2E4D266E00EB3B6B /* Loading */,
+				781C84ED2E4D266700EB3B6B /* Launch */,
+				781C84EC2E4D266000EB3B6B /* OB */,
+			);
+			path = StartScreens;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		781C84BC2E4D1D6200EB3B6B /* RooMood */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 781C84DE2E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMood" */;
+			buildPhases = (
+				781C84B92E4D1D6200EB3B6B /* Sources */,
+				781C84BA2E4D1D6200EB3B6B /* Frameworks */,
+				781C84BB2E4D1D6200EB3B6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				781C84BF2E4D1D6200EB3B6B /* RooMood */,
+			);
+			name = RooMood;
+			packageProductDependencies = (
+			);
+			productName = RooMood;
+			productReference = 781C84BD2E4D1D6200EB3B6B /* RooMood.app */;
+			productType = "com.apple.product-type.application";
+		};
+		781C84C92E4D1D6400EB3B6B /* RooMoodTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 781C84E12E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMoodTests" */;
+			buildPhases = (
+				781C84C62E4D1D6400EB3B6B /* Sources */,
+				781C84C72E4D1D6400EB3B6B /* Frameworks */,
+				781C84C82E4D1D6400EB3B6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				781C84CC2E4D1D6400EB3B6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				781C84CD2E4D1D6400EB3B6B /* RooMoodTests */,
+			);
+			name = RooMoodTests;
+			packageProductDependencies = (
+			);
+			productName = RooMoodTests;
+			productReference = 781C84CA2E4D1D6400EB3B6B /* RooMoodTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		781C84D32E4D1D6400EB3B6B /* RooMoodUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 781C84E42E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMoodUITests" */;
+			buildPhases = (
+				781C84D02E4D1D6400EB3B6B /* Sources */,
+				781C84D12E4D1D6400EB3B6B /* Frameworks */,
+				781C84D22E4D1D6400EB3B6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				781C84D62E4D1D6400EB3B6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				781C84D72E4D1D6400EB3B6B /* RooMoodUITests */,
+			);
+			name = RooMoodUITests;
+			packageProductDependencies = (
+			);
+			productName = RooMoodUITests;
+			productReference = 781C84D42E4D1D6400EB3B6B /* RooMoodUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		781C84B52E4D1D6200EB3B6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					781C84BC2E4D1D6200EB3B6B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					781C84C92E4D1D6400EB3B6B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 781C84BC2E4D1D6200EB3B6B;
+					};
+					781C84D32E4D1D6400EB3B6B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 781C84BC2E4D1D6200EB3B6B;
+					};
+				};
+			};
+			buildConfigurationList = 781C84B82E4D1D6200EB3B6B /* Build configuration list for PBXProject "RooMood" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 781C84B42E4D1D6200EB3B6B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 781C84BE2E4D1D6200EB3B6B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				781C84BC2E4D1D6200EB3B6B /* RooMood */,
+				781C84C92E4D1D6400EB3B6B /* RooMoodTests */,
+				781C84D32E4D1D6400EB3B6B /* RooMoodUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		781C84BB2E4D1D6200EB3B6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84C82E4D1D6400EB3B6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84D22E4D1D6400EB3B6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		781C84B92E4D1D6200EB3B6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84C62E4D1D6400EB3B6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		781C84D02E4D1D6400EB3B6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		781C84CC2E4D1D6400EB3B6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+			targetProxy = 781C84CB2E4D1D6400EB3B6B /* PBXContainerItemProxy */;
+		};
+		781C84D62E4D1D6400EB3B6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 781C84BC2E4D1D6200EB3B6B /* RooMood */;
+			targetProxy = 781C84D52E4D1D6400EB3B6B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		781C84DC2E4D1D6400EB3B6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		781C84DD2E4D1D6400EB3B6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		781C84DF2E4D1D6400EB3B6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RooMood: Mood Diary";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMood;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		781C84E02E4D1D6400EB3B6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RooMood: Mood Diary";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMood;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		781C84E22E4D1D6400EB3B6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMoodTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RooMood.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RooMood";
+			};
+			name = Debug;
+		};
+		781C84E32E4D1D6400EB3B6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMoodTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RooMood.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RooMood";
+			};
+			name = Release;
+		};
+		781C84E52E4D1D6400EB3B6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMoodUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RooMood;
+			};
+			name = Debug;
+		};
+		781C84E62E4D1D6400EB3B6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IOI.RooMoodUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RooMood;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		781C84B82E4D1D6200EB3B6B /* Build configuration list for PBXProject "RooMood" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				781C84DC2E4D1D6400EB3B6B /* Debug */,
+				781C84DD2E4D1D6400EB3B6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		781C84DE2E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMood" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				781C84DF2E4D1D6400EB3B6B /* Debug */,
+				781C84E02E4D1D6400EB3B6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		781C84E12E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMoodTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				781C84E22E4D1D6400EB3B6B /* Debug */,
+				781C84E32E4D1D6400EB3B6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		781C84E42E4D1D6400EB3B6B /* Build configuration list for PBXNativeTarget "RooMoodUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				781C84E52E4D1D6400EB3B6B /* Debug */,
+				781C84E62E4D1D6400EB3B6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 781C84B52E4D1D6200EB3B6B /* Project object */;
+}

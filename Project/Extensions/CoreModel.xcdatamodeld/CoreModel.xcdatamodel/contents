@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788.4" systemVersion="24G84" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="">
+    <entity name="DiaryModel" representedClassName="DiaryModel" syncable="YES" codeGenerationType="class">
+        <attribute name="diDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="diEntry" optional="YES" attributeType="String"/>
+        <attribute name="diName" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="MoodModel" representedClassName="MoodModel" syncable="YES" codeGenerationType="class">
+        <attribute name="moDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="moPic" optional="YES" attributeType="String"/>
+        <attribute name="moTx" optional="YES" attributeType="String"/>
+    </entity>
+</model>
